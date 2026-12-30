@@ -1,2 +1,2 @@
 # landing_web
-landing repo for html referrals
+landing pages repo
